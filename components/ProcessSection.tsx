@@ -176,7 +176,7 @@ export default function ProcessSection() {
           <div
             ref={lineRef}
             className="hidden md:block absolute left-1/2 top-0 bottom-0 w-0.5 bg-gradient-to-b from-primary-600 via-gold to-accent -translate-x-1/2 rounded-full origin-top"
-            style={{ scaleY: 0 }}
+            style={{ transform: 'scaleY(0)' }}
           />
 
           {steps.map((step, i) => (

@@ -16,32 +16,32 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: 'Shahnai Pvt Ltd | Premium Food Manufacturer & Wholesale Supplier',
+  title: 'Shahnai Food Products | Boondi Dana · Chana Besan · Sattu · Til Oil — Wholesale Gorakhpur',
   description:
-    'Shahnai Pvt Ltd is a leading manufacturer and wholesale supplier of Til Oil, Laddu Dana, Namkeen, Besan and premium Imported Dates from Gorakhpur, Uttar Pradesh. Trusted by distributors and retailers across India.',
+    'Shahnai Food Products & Shanker Pyari Industries — trusted manufacturer & wholesale supplier of Boondi Dana, Chana Besan, Chana Sattu, and Pooja Til Oil from Gorakhpur, Uttar Pradesh. Since 2003. नाम विश्वास का।',
   keywords:
-    'Shahnai, til oil, sesame oil, laddu dana, namkeen, besan, imported dates, wholesale food supplier, Gorakhpur, Uttar Pradesh, edible oil manufacturer',
-  authors: [{ name: 'Shahnai Pvt Ltd' }],
+    'Shahnai Food Products, Shanker Pyari Industries, Boondi Dana, Chana Besan, Chana Sattu, Pooja Til Oil, Lazeez, Shri Balaji Bhog, wholesale food supplier, Gorakhpur, Uttar Pradesh, til oil manufacturer, besan wholesale',
+  authors: [{ name: 'Shahnai Food Products & Shanker Pyari Industries' }],
   openGraph: {
-    title: 'Shahnai Pvt Ltd | Premium Food Manufacturer & Wholesale Supplier',
+    title: 'Shahnai Food Products | Wholesale Boondi Dana · Besan · Sattu · Til Oil',
     description:
-      'Premium Til Oil, Laddu Dana, Namkeen, Besan and Imported Dates for Distributors and Retailers across India.',
+      'Premium Boondi Dana, Chana Besan, Chana Sattu, and Pooja Til Oil for Distributors and Retailers across India. Since 2003 — नाम विश्वास का।',
     url: 'https://shahnai.in',
-    siteName: 'Shahnai Pvt Ltd',
+    siteName: 'Shahnai Food Products',
     type: 'website',
     images: [
       {
         url: '/og-image.jpg',
         width: 1200,
         height: 630,
-        alt: 'Shahnai Pvt Ltd',
+        alt: 'Shahnai Food Products — Gorakhpur, UP',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Shahnai Pvt Ltd | Premium Food Manufacturer',
-    description: 'Premium food manufacturing & wholesale supply from Gorakhpur, UP.',
+    title: 'Shahnai Food Products | Wholesale Food Manufacturer — Gorakhpur',
+    description: 'Premium food manufacturing & wholesale supply from Gorakhpur, UP. Since 2003.',
   },
   robots: {
     index: true,
@@ -64,15 +64,15 @@ export default function RootLayout({
             __html: JSON.stringify({
               '@context': 'https://schema.org',
               '@type': 'Organization',
-              name: 'Shahnai Pvt Ltd',
+              name: 'Shahnai Food Products & Shanker Pyari Industries',
               description:
-                'Premium food manufacturer and wholesale supplier of Til Oil, Laddu Dana, Namkeen, Besan and Imported Dates.',
+                'Premium food manufacturer and wholesale supplier of Boondi Dana, Chana Besan, Chana Sattu, and Pooja Til Oil. Since 2003.',
               url: 'https://shahnai.in',
-              telephone: '+91-8081585715',
-              email: 'shahnai_brand@gmail.com',
+              telephone: ['+91-9670998891', '+91-9415139101'],
+              email: 'industriesshankerpyari2020@gmail.com',
               address: {
                 '@type': 'PostalAddress',
-                streetAddress: 'Mirzapur, Godiyana',
+                streetAddress: 'Mirzapur',
                 addressLocality: 'Gorakhpur',
                 addressRegion: 'Uttar Pradesh',
                 postalCode: '273005',

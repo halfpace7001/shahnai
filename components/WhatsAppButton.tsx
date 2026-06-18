@@ -36,7 +36,7 @@ export default function WhatsAppButton() {
 
       <a
         ref={buttonRef}
-        href="https://wa.me/918081585715?text=Hello%20Shahnai%20Pvt%20Ltd%2C%20I%20would%20like%20to%20know%20more%20about%20your%20wholesale%20products."
+        href="https://wa.me/919670998891?text=Hello%20Shahnai%20Food%20Products%2C%20I%20would%20like%20to%20know%20more%20about%20your%20wholesale%20products."
         target="_blank"
         rel="noopener noreferrer"
         className="relative w-16 h-16 bg-green-500 hover:bg-green-600 rounded-full flex items-center justify-center shadow-2xl shadow-green-500/40 hover:shadow-green-500/60 transition-all duration-300 hover:scale-110 block"

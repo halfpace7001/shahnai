@@ -15,8 +15,8 @@ const highlights = [
   },
   {
     icon: <FiShield className="w-6 h-6" />,
-    title: 'Food Safety Standards',
-    desc: 'FSSAI certified and hygienically processed facility',
+    title: 'FSSAI Certified',
+    desc: 'Hygienically processed, food-safe facility',
   },
   {
     icon: <FiTruck className="w-6 h-6" />,
@@ -25,8 +25,8 @@ const highlights = [
   },
   {
     icon: <FiCheckCircle className="w-6 h-6" />,
-    title: 'Trusted Since 2009',
-    desc: 'Over 15 years of excellence in food manufacturing',
+    title: 'Trusted Since 2003',
+    desc: 'Over 20 years of excellence in food manufacturing',
   },
 ];
 
@@ -38,7 +38,6 @@ export default function AboutSection() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // Text animation
       gsap.fromTo(
         textRef.current,
         { x: -60, opacity: 0 },
@@ -55,7 +54,6 @@ export default function AboutSection() {
         }
       );
 
-      // Image animation
       gsap.fromTo(
         imageRef.current,
         { x: 60, opacity: 0, scale: 0.95 },
@@ -73,7 +71,6 @@ export default function AboutSection() {
         }
       );
 
-      // Highlights stagger
       if (highlightsRef.current?.children) {
         gsap.fromTo(
           Array.from(highlightsRef.current.children),
@@ -101,23 +98,29 @@ export default function AboutSection() {
     <section id="about" ref={sectionRef} className="section-padding bg-white relative overflow-hidden">
       {/* Background decoration */}
       <div className="absolute top-0 right-0 w-1/3 h-full bg-cream opacity-50 rounded-l-full" />
-      <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-primary-50 rounded-full opacity-50" />
+      <div className="absolute -bottom-20 -left-20 w-72 h-72 bg-primary-50 rounded-full opacity-30" />
 
       <div className="container-custom relative z-10">
         {/* Section header */}
         <div className="text-center mb-16">
           <div className="inline-flex items-center gap-2 bg-primary-50 text-primary-600 rounded-full px-5 py-2 text-sm font-semibold mb-4">
             <div className="w-2 h-2 rounded-full bg-primary-600" />
-            About Shahnai Pvt Ltd
+            About Shahnai Food Products
           </div>
           <h2 className="section-title text-gray-900 mb-4">
             A Legacy of{' '}
             <span className="text-gradient-green">Quality</span> &{' '}
             <span className="text-gradient-gold">Trust</span>
           </h2>
+          <p
+            className="text-2xl font-bold text-primary-600 mb-3"
+            style={{ fontFamily: "'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif" }}
+          >
+            20 वर्षों से आपकी सेवा में
+          </p>
           <p className="section-subtitle max-w-2xl mx-auto">
-            From the heartland of Uttar Pradesh, we bring you the finest food products,
-            crafted with tradition and modern manufacturing excellence.
+            From the heartland of Gorakhpur, Uttar Pradesh, we bring you the finest food products
+            crafted with tradition, purity, and modern manufacturing excellence.
           </p>
         </div>
 
@@ -125,20 +128,20 @@ export default function AboutSection() {
           {/* Left - Text Content */}
           <div ref={textRef} style={{ opacity: 0 }}>
             <h3 className="text-2xl md:text-3xl font-bold text-gray-900 mb-6 leading-tight">
-              Gorakhpur's Premier Food Manufacturing & Wholesale Hub
+              Gorakhpur's Trusted Food Manufacturing & Wholesale Hub
             </h3>
-            <p className="text-gray-600 font-inter leading-relaxed mb-6">
-              Located in Mirzapur, Godiyana, Gorakhpur, Uttar Pradesh, Shahnai Pvt Ltd
-              has established itself as a trusted name in the food manufacturing industry.
-              With over 15 years of expertise, we specialize in producing and supplying
-              premium quality edible oils, food ingredients, namkeens, and imported dates.
+            <p className="text-gray-600 font-inter leading-relaxed mb-4">
+              Located in Mirzapur, Gorakhpur, Uttar Pradesh,{' '}
+              <strong className="text-gray-800">Shahnai Food Products</strong> &{' '}
+              <strong className="text-gray-800">Shanker Pyari Industries</strong> have established
+              themselves as a trusted name in the food manufacturing industry since 2003.
             </p>
-            <p className="text-gray-600 font-inter leading-relaxed mb-8">
-              Our state-of-the-art manufacturing facility adheres to the highest food
-              safety standards, ensuring that every product that reaches our wholesale
-              partners and end consumers meets stringent quality benchmarks. We take pride
-              in our transparent supply chain, competitive wholesale pricing, and commitment
-              to customer satisfaction.
+            <p className="text-gray-600 font-inter leading-relaxed mb-6">
+              With over 20 years of expertise, we specialize in producing and supplying premium
+              quality Boondi Dana, Chana Besan, Chana Sattu, and Pooja Til Oil under our trusted
+              brands — <strong className="text-primary-600">Shahnai</strong>,{' '}
+              <strong className="text-primary-600">Lazeez</strong>, and{' '}
+              <strong className="text-primary-600">Shri Balaji Bhog</strong>.
             </p>
 
             <div className="flex flex-col gap-3 mb-8">
@@ -148,6 +151,7 @@ export default function AboutSection() {
                 'Quality Control at Every Stage',
                 'Reliable Pan-India Distribution Network',
                 'Competitive Wholesale & Bulk Pricing',
+                'Multiple Brand Variants Available',
               ].map((point, i) => (
                 <div key={i} className="flex items-center gap-3">
                   <div className="w-6 h-6 rounded-full bg-primary-50 flex items-center justify-center flex-shrink-0">
@@ -156,6 +160,18 @@ export default function AboutSection() {
                   <span className="text-gray-700 font-medium">{point}</span>
                 </div>
               ))}
+            </div>
+
+            {/* CEO / MD info */}
+            <div className="flex gap-4 mb-8">
+              <div className="bg-primary-50 border border-primary-100 rounded-2xl px-5 py-4 text-center flex-1">
+                <div className="text-xs text-gray-500 font-semibold uppercase tracking-widest mb-1">CEO</div>
+                <div className="text-gray-900 font-bold">Manoj Agrahari</div>
+              </div>
+              <div className="bg-gold-50 border border-gold-100 rounded-2xl px-5 py-4 text-center flex-1">
+                <div className="text-xs text-gray-500 font-semibold uppercase tracking-widest mb-1">M.D.</div>
+                <div className="text-gray-900 font-bold">Deepak Agrahari</div>
+              </div>
             </div>
 
             <div className="flex gap-6">
@@ -168,7 +184,7 @@ export default function AboutSection() {
                 Partner With Us
               </button>
               <a
-                href="tel:+918081585715"
+                href="tel:+919670998891"
                 className="flex items-center gap-2 text-primary-600 font-semibold hover:text-primary-700 transition-colors"
               >
                 <FiCheckCircle className="w-5 h-5" />
@@ -184,7 +200,7 @@ export default function AboutSection() {
               <div
                 className="h-80 bg-cover bg-center"
                 style={{
-                  backgroundImage: `url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?w=800&q=80')`,
+                  backgroundImage: `url('https://images.unsplash.com/photo-1596797038530-2c107229654b?w=800&q=80')`,
                 }}
               />
               <div className="absolute inset-0 bg-gradient-to-t from-primary-900/60 to-transparent" />
@@ -196,7 +212,7 @@ export default function AboutSection() {
                     </div>
                     <div>
                       <div className="text-white font-bold text-lg">FSSAI Certified</div>
-                      <div className="text-white/70 text-sm">Quality Manufacturing</div>
+                      <div className="text-white/70 text-sm">Quality Manufacturing Since 2003</div>
                     </div>
                   </div>
                 </div>
@@ -211,7 +227,7 @@ export default function AboutSection() {
                   className="bg-white rounded-2xl p-5 shadow-lg shadow-gray-100 border border-gray-100 hover:border-primary-200 hover:shadow-primary-100 transition-all duration-300 card-hover"
                   style={{ opacity: 0 }}
                 >
-                  <div className="w-11 h-11 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center mb-3 transition-all duration-300 group-hover:bg-primary-600 group-hover:text-white">
+                  <div className="w-11 h-11 rounded-xl bg-primary-50 text-primary-600 flex items-center justify-center mb-3">
                     {item.icon}
                   </div>
                   <h4 className="font-bold text-gray-900 text-sm mb-1">{item.title}</h4>
@@ -221,9 +237,9 @@ export default function AboutSection() {
             </div>
 
             {/* Floating badge */}
-            <div className="absolute -top-5 -right-5 bg-gold text-white rounded-2xl p-4 shadow-xl shadow-gold/30 rotate-6 hover:rotate-0 transition-transform duration-300">
+            <div className="absolute -top-5 -right-5 bg-primary-600 text-white rounded-2xl p-4 shadow-xl shadow-primary-600/30 rotate-6 hover:rotate-0 transition-transform duration-300">
               <div className="text-center">
-                <div className="text-2xl font-bold">15+</div>
+                <div className="text-2xl font-bold">20+</div>
                 <div className="text-xs font-medium opacity-90">Years of Trust</div>
               </div>
             </div>

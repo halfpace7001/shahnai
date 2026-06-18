@@ -30,11 +30,10 @@ interface FormData {
 }
 
 const products = [
-  'Til Oil (Sesame Oil)',
-  'Laddu Dana',
-  'Namkeen Range',
-  'Besan (Gram Flour)',
-  'Premium Imported Dates',
+  'Boondi Dana (Shahnai Gold / Lazeez Gold)',
+  'Chana Besan (Shri Balaji Bhog / Lazeez)',
+  'Chana Sattu (Lazeez)',
+  'Pooja Til Oil',
   'Multiple Products',
 ];
 
@@ -91,17 +90,15 @@ export default function ContactSection() {
 
   const onSubmit = async (data: FormData) => {
     setIsLoading(true);
-    // Simulate form submission
     await new Promise((r) => setTimeout(r, 1500));
     setIsLoading(false);
     setSubmitted(true);
     reset();
 
-    // WhatsApp redirect
     const message = encodeURIComponent(
-      `Hello Shahnai Pvt Ltd,\n\nName: ${data.name}\nCompany: ${data.company}\nPhone: ${data.phone}\nEmail: ${data.email}\nProduct Requirement: ${data.product}\nQuantity: ${data.quantity}\nMessage: ${data.message}`
+      `Hello Shahnai Food Products,\n\nName: ${data.name}\nCompany: ${data.company}\nPhone: ${data.phone}\nEmail: ${data.email}\nProduct Requirement: ${data.product}\nQuantity: ${data.quantity}\nMessage: ${data.message}`
     );
-    window.open(`https://wa.me/918081585715?text=${message}`, '_blank');
+    window.open(`https://wa.me/919670998891?text=${message}`, '_blank');
   };
 
   return (
@@ -132,28 +129,28 @@ export default function ContactSection() {
 
         <div className="grid lg:grid-cols-5 gap-12 items-start">
           {/* Contact Info */}
-          <div ref={infoRef} className="lg:col-span-2 space-y-6" style={{ opacity: 0 }}>
+          <div ref={infoRef} className="lg:col-span-2 space-y-5" style={{ opacity: 0 }}>
             {/* Info cards */}
             {[
               {
                 icon: <FiMapPin className="w-6 h-6 text-primary-600" />,
                 title: 'Our Location',
-                lines: ['Mirzapur, Godiyana,', 'Gorakhpur, Uttar Pradesh – 273005'],
-                action: 'https://maps.google.com/?q=Mirzapur+Godiyana+Gorakhpur+UP+273005',
+                lines: ['Mirzapur, Gorakhpur,', 'Uttar Pradesh – 273005'],
+                action: 'https://maps.google.com/?q=Mirzapur+Gorakhpur+UP+273005',
                 actionLabel: 'Get Directions →',
               },
               {
                 icon: <FiPhone className="w-6 h-6 text-primary-600" />,
                 title: 'Call / WhatsApp',
-                lines: ['+91 80815 85715'],
-                action: 'tel:+918081585715',
+                lines: ['+91 96709 98891', '+91 94151 39101'],
+                action: 'tel:+919670998891',
                 actionLabel: 'Call Now →',
               },
               {
                 icon: <FiMail className="w-6 h-6 text-primary-600" />,
                 title: 'Email Us',
-                lines: ['shahnai_brand@gmail.com'],
-                action: 'mailto:shahnai_brand@gmail.com',
+                lines: ['industriesshankerpyari2020@gmail.com'],
+                action: 'mailto:industriesshankerpyari2020@gmail.com',
                 actionLabel: 'Send Email →',
               },
               {
@@ -197,7 +194,7 @@ export default function ContactSection() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Shahnai Pvt Ltd Location"
+                title="Shahnai Food Products Location"
               />
             </div>
           </div>

@@ -8,8 +8,8 @@ import { FiArrowRight, FiPlay } from 'react-icons/fi';
 gsap.registerPlugin(ScrollTrigger);
 
 const stats = [
-  { value: 15, suffix: '+', label: 'Years Experience' },
-  { value: 5, suffix: '+', label: 'Product Categories' },
+  { value: 20, suffix: '+', label: 'Years Experience' },
+  { value: 4, suffix: '+', label: 'Product Categories' },
   { value: 500, suffix: '+', label: 'Wholesale Partners' },
   { value: 10, suffix: 'K+', label: 'Product Deliveries' },
 ];
@@ -25,7 +25,6 @@ export default function HeroSection() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // Hero entrance timeline
       const tl = gsap.timeline({ delay: 0.5 });
 
       tl.fromTo(
@@ -59,7 +58,6 @@ export default function HeroSection() {
           '-=0.4'
         );
 
-      // Floating background circles
       gsap.to(bgCircle1Ref.current, {
         y: -30,
         x: 20,
@@ -81,7 +79,6 @@ export default function HeroSection() {
         delay: 1,
       });
 
-      // Counter animation for stats
       const counters = statsRef.current?.querySelectorAll('.counter-value');
       counters?.forEach((counter, i) => {
         const target = stats[i].value;
@@ -122,13 +119,22 @@ export default function HeroSection() {
       {/* Background Pattern */}
       <div className="absolute inset-0 overflow-hidden">
         {/* Gradient overlay */}
-        <div className="absolute inset-0 bg-gradient-to-br from-primary-900/90 via-primary-800/80 to-primary-700/70" />
+        <div className="absolute inset-0 bg-gradient-to-br from-red-950/90 via-primary-800/80 to-primary-700/70" />
 
         {/* Animated background image */}
         <div
-          className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-20"
+          className="absolute inset-0 bg-cover bg-center bg-no-repeat opacity-15"
           style={{
-            backgroundImage: `url('https://images.unsplash.com/photo-1605000797499-95a51c5269ae?w=1920&q=80')`,
+            backgroundImage: `url('https://images.unsplash.com/photo-1596797038530-2c107229654b?w=1920&q=80')`,
+          }}
+        />
+
+        {/* Mandala / decorative pattern overlay */}
+        <div
+          className="absolute inset-0 opacity-5"
+          style={{
+            backgroundImage: `url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.8'%3E%3Cpath d='M40 40m-1 0a1 1 0 1 0 2 0a1 1 0 1 0-2 0'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")`,
+            backgroundSize: '60px 60px',
           }}
         />
 
@@ -171,10 +177,20 @@ export default function HeroSection() {
       {/* Content */}
       <div className="relative z-10 container-custom text-center pt-24 pb-16">
         {/* Badge */}
-        <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2.5 text-white/90 text-sm font-medium mb-8">
+        <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2.5 text-white/90 text-sm font-medium mb-4">
           <div className="w-2 h-2 rounded-full bg-gold animate-pulse" />
-          Trusted Food Manufacturer Since 2009
+          Trusted Food Manufacturer Since 2003
           <div className="w-2 h-2 rounded-full bg-accent animate-pulse" style={{ animationDelay: '0.5s' }} />
+        </div>
+
+        {/* Hindi tagline badge */}
+        <div className="mb-8">
+          <span
+            className="text-xl md:text-2xl font-bold text-gold-300"
+            style={{ fontFamily: "'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif", textShadow: '0 2px 8px rgba(0,0,0,0.4)' }}
+          >
+            नाम विश्वास का
+          </span>
         </div>
 
         {/* Main Headline */}
@@ -183,20 +199,25 @@ export default function HeroSection() {
           className="text-4xl md:text-6xl lg:text-7xl font-bold text-white font-poppins leading-tight mb-6 max-w-5xl mx-auto"
           style={{ opacity: 0 }}
         >
-          Trusted Food{' '}
-          <span className="text-gradient-gold">Manufacturing</span> &
+          Premium Quality{' '}
+          <span className="text-gradient-gold">Food Products</span>
           <br />
-          Wholesale Solutions
+          <span className="text-4xl md:text-5xl lg:text-6xl">Wholesale Across India</span>
         </h1>
 
         {/* Subtitle */}
         <p
           ref={subtitleRef}
-          className="text-lg md:text-xl lg:text-2xl text-white/80 font-inter leading-relaxed mb-10 max-w-3xl mx-auto"
+          className="text-lg md:text-xl lg:text-2xl text-white/80 font-inter leading-relaxed mb-3 max-w-3xl mx-auto"
           style={{ opacity: 0 }}
         >
-          Premium Til Oil, Laddu Dana, Namkeen, Besan and Imported Dates for
-          Distributors, Retailers and Wholesalers Across India.
+          Boondi Dana · Chana Besan · Chana Sattu · Pooja Til Oil
+        </p>
+        <p
+          className="text-base md:text-lg text-white/60 font-inter mb-10 max-w-2xl mx-auto"
+        >
+          Manufactured & Supplied by <strong className="text-white/80">Shahnai Food Products</strong> &<br className="hidden md:block" />
+          <strong className="text-white/80">Shanker Pyari Industries</strong>, Gorakhpur, U.P.
         </p>
 
         {/* Buttons */}
@@ -239,6 +260,16 @@ export default function HeroSection() {
               <div className="text-white/70 text-sm font-medium">{stat.label}</div>
             </div>
           ))}
+        </div>
+
+        {/* Hindi brand promise */}
+        <div className="mt-10">
+          <p
+            className="text-sm text-white/50 italic"
+            style={{ fontFamily: "'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif" }}
+          >
+            शहनाई का वादा — शुद्ध खाइए, स्वस्थ रहिए
+          </p>
         </div>
       </div>
 

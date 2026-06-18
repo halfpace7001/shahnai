@@ -50,13 +50,20 @@ export default function CTASection() {
           Ready to Partner With Us?
         </div>
 
-        <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white font-poppins leading-tight mb-6 max-w-4xl mx-auto">
+        <h2 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white font-poppins leading-tight mb-4 max-w-4xl mx-auto">
           Looking for a Reliable{' '}
           <span className="text-gradient-gold">Wholesale</span> Food Supplier?
         </h2>
 
-        <p className="text-xl text-white/80 font-inter mb-10 max-w-2xl mx-auto leading-relaxed">
-          Join 500+ businesses across India who trust Shahnai Pvt Ltd for premium
+        <p
+          className="text-xl text-gold-300 font-bold mb-3"
+          style={{ fontFamily: "'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif" }}
+        >
+          शहनाई का वादा — शुद्ध खाइए, स्वस्थ रहिए
+        </p>
+
+        <p className="text-lg text-white/80 font-inter mb-10 max-w-2xl mx-auto leading-relaxed">
+          Join 500+ businesses across India who trust <strong>Shahnai Food Products</strong> for premium
           quality food products with competitive wholesale pricing and reliable delivery.
         </p>
 
@@ -71,7 +78,7 @@ export default function CTASection() {
             <FiArrowRight className="w-5 h-5" />
           </button>
           <a
-            href="https://wa.me/918081585715?text=Hello%20Shahnai%20Pvt%20Ltd%2C%20I%20would%20like%20to%20know%20more%20about%20your%20wholesale%20products."
+            href="https://wa.me/919670998891?text=Hello%20Shahnai%20Food%20Products%2C%20I%20would%20like%20to%20know%20more%20about%20your%20wholesale%20products."
             target="_blank"
             rel="noopener noreferrer"
             className="btn-outline text-base px-10 py-4"
@@ -86,19 +93,27 @@ export default function CTASection() {
         {/* Quick contact */}
         <div className="flex flex-col sm:flex-row items-center justify-center gap-8 text-white/70">
           <a
-            href="tel:+918081585715"
+            href="tel:+919670998891"
             className="flex items-center gap-2 hover:text-white transition-colors"
           >
             <FiPhone className="w-4 h-4" />
-            +91 80815 85715
+            +91 96709 98891
           </a>
           <div className="w-px h-6 bg-white/20 hidden sm:block" />
           <a
-            href="mailto:shahnai_brand@gmail.com"
+            href="tel:+919415139101"
+            className="flex items-center gap-2 hover:text-white transition-colors"
+          >
+            <FiPhone className="w-4 h-4" />
+            +91 94151 39101
+          </a>
+          <div className="w-px h-6 bg-white/20 hidden sm:block" />
+          <a
+            href="mailto:industriesshankerpyari2020@gmail.com"
             className="flex items-center gap-2 hover:text-white transition-colors"
           >
             <FiMail className="w-4 h-4" />
-            shahnai_brand@gmail.com
+            industriesshankerpyari2020@gmail.com
           </a>
         </div>
       </div>

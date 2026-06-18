@@ -10,108 +10,99 @@ gsap.registerPlugin(ScrollTrigger);
 interface Product {
   id: string;
   name: string;
+  hindiName?: string;
   emoji: string;
   description: string;
   imageUrl: string;
   bgColor: string;
   accentColor: string;
   variants: string[];
-  applications: string[];
+  packingSizes: string[];
   features: string[];
   badge?: string;
+  brands: string[];
 }
 
 const products: Product[] = [
   {
-    id: 'til-oil',
-    name: 'Til Oil (Sesame Oil)',
-    emoji: '🫙',
+    id: 'boondi-dana',
+    name: 'Boondi Dana',
+    emoji: '🟡',
     description:
-      'Pure, hygienically extracted sesame oil available in multiple packaging sizes for retail and wholesale.',
-    imageUrl: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&q=80',
-    bgColor: 'from-amber-50 to-yellow-50',
+      'Premium quality Boondi Dana for making crispy ladoos, prasad, and sweets. Available in multiple variants under Shahnai Gold and Lazeez Gold brands.',
+    imageUrl: 'https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=600&q=80',
+    bgColor: 'from-amber-50 to-orange-50',
     accentColor: 'bg-amber-500',
-    variants: ['200 ml', '500 ml', '1 Litre', '2 Litre', '5 Litre', 'Bulk Packaging'],
-    applications: ['Cooking', 'Deep Frying', 'Flavoring', 'Export'],
-    features: ['100% Pure', 'Cold Pressed', 'No Additives', 'High Quality'],
+    brands: ['Shahnai Gold', 'Lazeez Gold'],
+    packingSizes: ['5 Kg', '25 Kg', '50 Kg'],
+    variants: ['Shahnai Gold Boondi Dana', 'Lazeez Gold Boondi Dana'],
+    features: ['Premium Grade', 'Uniform Size', 'Hygienic Processing', 'Bulk Available'],
     badge: 'Best Seller',
   },
   {
-    id: 'laddu-dana',
-    name: 'Laddu Dana',
-    emoji: '🟡',
-    description:
-      'Premium quality laddu dana in multiple variants for sweet shops, prasad, and food manufacturers.',
-    imageUrl: 'https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=600&q=80',
-    bgColor: 'from-orange-50 to-amber-50',
-    accentColor: 'bg-orange-500',
-    variants: ['Mota Laddu Dana', 'Medium Laddu Dana', 'Patla Laddu Dana'],
-    applications: ['Sweets', 'Prasad', 'Food Manufacturing', 'Mithai Shops'],
-    features: ['Premium Grade', 'Uniform Size', 'Hygienic Processing', 'Bulk Available'],
-  },
-  {
-    id: 'namkeen',
-    name: 'Namkeen Range',
-    emoji: '🥜',
-    description:
-      'Crunchy and flavorful namkeens crafted with premium spices and quality ingredients.',
-    imageUrl: 'https://images.unsplash.com/photo-1612929633738-8fe44f7ec841?w=600&q=80',
-    bgColor: 'from-red-50 to-orange-50',
-    accentColor: 'bg-red-500',
-    variants: ['Aloo Bhujia', 'Mixture', 'Sev', 'Chana Mix', 'Special Namkeen'],
-    applications: ['Retail', 'Wholesale', 'Hotels', 'Restaurants'],
-    features: ['Fresh & Crunchy', 'Premium Spices', 'Hygienic Packaging', 'Extended Shelf Life'],
-  },
-  {
-    id: 'besan',
-    name: 'Besan (Gram Flour)',
+    id: 'chana-besan',
+    name: 'Chana Besan',
+    hindiName: 'चना बेसन',
     emoji: '🌾',
     description:
-      'Finely milled gram flour in multiple grades for sweets, snacks, restaurants, and food manufacturing.',
+      'Finely milled 100% pure gram flour for making pakoras, sweets, and snacks. Available under Shri Balaji Bhog and Lazeez brands.',
     imageUrl: 'https://images.unsplash.com/photo-1599360889420-da1afaba9edc?w=600&q=80',
-    bgColor: 'from-yellow-50 to-lime-50',
+    bgColor: 'from-yellow-50 to-amber-50',
     accentColor: 'bg-yellow-600',
-    variants: ['Fine Besan', 'Standard Besan', 'Commercial Besan'],
-    applications: ['Sweets', 'Snacks', 'Restaurants', 'Manufacturing'],
-    features: ['Finely Milled', 'High Protein', 'No Preservatives', 'Bulk Supply'],
+    brands: ['Shri Balaji Bhog', 'Lazeez'],
+    packingSizes: ['200g', '500g', '1 kg', '5 kg', '30 kg', '40 kg'],
+    variants: ['Shri Balaji Bhog Chana Besan', 'Lazeez Chana Besan'],
+    features: ['100% Chana Dal', 'Finely Milled', 'No Preservatives', 'Pure Hai Best Hai'],
   },
   {
-    id: 'dates',
-    name: 'Premium Imported Dates',
-    emoji: '🌴',
+    id: 'chana-sattu',
+    name: 'Chana Sattu',
+    hindiName: 'चना सत्तू',
+    emoji: '🫙',
     description:
-      'Directly imported premium quality dates from Dubai for wholesale distribution across India.',
-    imageUrl: 'https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=600&q=80',
-    bgColor: 'from-amber-50 to-brown-50',
-    accentColor: 'bg-amber-800',
-    variants: ['Medjool Dates', 'Ajwa Dates', 'Sukkari Dates', 'Safawi Dates'],
-    applications: ['Retail', 'Gifting', 'Hotels', 'Supermarkets'],
-    features: ['Directly from Dubai', 'Premium Quality', 'Fresh Import', 'Wholesale Available'],
-    badge: 'Imported',
+      'Nutritious roasted gram flour — Chana Sattu — made from 100% Chana Dal. Available under the Lazeez brand for retail and wholesale.',
+    imageUrl: 'https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?w=600&q=80',
+    bgColor: 'from-orange-50 to-yellow-50',
+    accentColor: 'bg-orange-500',
+    brands: ['Lazeez'],
+    packingSizes: ['200g', '500g', '1 kg', '25 kg'],
+    variants: ['Lazeez Chana Sattu — Premium Quality'],
+    features: ['100% Chana Dal', 'Roasted & Pure', 'High Protein', 'Pure Hai Best Hai'],
+  },
+  {
+    id: 'pooja-til-oil',
+    name: 'Pooja Til Oil',
+    hindiName: 'पूजा तिल तेल',
+    emoji: '🛢️',
+    description:
+      'Pure sesame (til) oil for cooking, puja, and ayurvedic use. Available in multiple sizes under Pooja Til Oil, Til Vatika, Til Darshan, and other trusted sub-brands.',
+    imageUrl: 'https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?w=600&q=80',
+    bgColor: 'from-amber-50 to-yellow-50',
+    accentColor: 'bg-amber-600',
+    brands: ['Pooja Til Oil', 'Til Vatika', 'Til Darshan', 'Bigbull Sidhi'],
+    packingSizes: ['200 ml', '500 ml', '1 Ltr'],
+    variants: ['Pooja Til Oil', 'Til Vatika', 'Til Darshan', 'Bigbull Sidhi'],
+    features: ['100% Pure', 'Cold Pressed', 'No Additives', 'Cooking & Puja Use'],
+    badge: 'Premium',
   },
 ];
 
-function ProductCard({ product, index }: { product: Product; index: number }) {
+function ProductCard({ product }: { product: Product }) {
   const [expanded, setExpanded] = useState(false);
-  const cardRef = useRef<HTMLDivElement>(null);
 
   return (
-    <div
-      ref={cardRef}
-      className="product-card group"
-      style={{ opacity: 0 }}
-    >
+    <div className="product-card group" style={{ opacity: 0 }}>
       {/* Image */}
       <div className={`relative h-52 bg-gradient-to-br ${product.bgColor} overflow-hidden`}>
         <div
           className="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-110"
           style={{ backgroundImage: `url('${product.imageUrl}')` }}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
 
         {/* Badge */}
         {product.badge && (
-          <div className="absolute top-4 left-4 bg-gold text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg">
+          <div className="absolute top-4 left-4 bg-primary-600 text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-lg">
             ⭐ {product.badge}
           </div>
         )}
@@ -120,13 +111,34 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
         <div className="absolute top-4 right-4 text-4xl">{product.emoji}</div>
 
         {/* Product name on image */}
-        <div className="absolute bottom-4 left-4">
+        <div className="absolute bottom-4 left-4 right-4">
           <h3 className="text-white font-bold text-xl font-poppins shadow-sm">{product.name}</h3>
+          {product.hindiName && (
+            <p
+              className="text-white/80 text-sm mt-0.5"
+              style={{ fontFamily: "'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif" }}
+            >
+              {product.hindiName}
+            </p>
+          )}
         </div>
       </div>
 
       {/* Content */}
       <div className="p-6">
+        {/* Brands */}
+        <div className="flex flex-wrap gap-2 mb-3">
+          {product.brands.map((brand, i) => (
+            <span
+              key={i}
+              className="bg-gold-50 text-gold-700 border border-gold-200 text-xs font-bold px-3 py-1 rounded-full"
+              style={{ color: '#A87C11' }}
+            >
+              {brand}
+            </span>
+          ))}
+        </div>
+
         <p className="text-gray-600 font-inter text-sm leading-relaxed mb-4">{product.description}</p>
 
         {/* Features */}
@@ -141,6 +153,14 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
           ))}
         </div>
 
+        {/* Packing sizes */}
+        <div className="mb-3">
+          <div className="flex items-center gap-2 text-gray-700 font-semibold text-sm mb-2">
+            <FiPackage className="w-4 h-4 text-primary-600" />
+            Packing: <span className="text-gray-600 font-normal">{product.packingSizes.join(' · ')}</span>
+          </div>
+        </div>
+
         {/* Variants toggle */}
         <button
           onClick={() => setExpanded(!expanded)}
@@ -151,14 +171,15 @@ function ProductCard({ product, index }: { product: Product; index: number }) {
         </button>
 
         {expanded && (
-          <div className="flex flex-wrap gap-2 mt-3 mb-4">
+          <div className="flex flex-col gap-1.5 mt-2 mb-4">
             {product.variants.map((v, i) => (
-              <span
+              <div
                 key={i}
-                className="bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium px-3 py-1.5 rounded-lg"
+                className="flex items-center gap-2 bg-gray-50 border border-gray-200 text-gray-700 text-xs font-medium px-3 py-2 rounded-lg"
               >
+                <div className="w-2 h-2 rounded-full bg-primary-400 flex-shrink-0" />
                 {v}
-              </span>
+              </div>
             ))}
           </div>
         )}
@@ -185,7 +206,6 @@ export default function ProductsSection() {
 
   useEffect(() => {
     const ctx = gsap.context(() => {
-      // Header animation
       gsap.fromTo(
         headerRef.current,
         { y: 50, opacity: 0 },
@@ -202,7 +222,6 @@ export default function ProductsSection() {
         }
       );
 
-      // Product cards stagger
       if (gridRef.current?.children) {
         gsap.fromTo(
           Array.from(gridRef.current.children),
@@ -235,8 +254,8 @@ export default function ProductsSection() {
     >
       {/* Background */}
       <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary-600 via-gold to-accent" />
-      <div className="absolute -top-40 -right-40 w-96 h-96 bg-primary-50 rounded-full opacity-50" />
-      <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-gold-50/30 rounded-full opacity-50" />
+      <div className="absolute -top-40 -right-40 w-96 h-96 bg-primary-50 rounded-full opacity-40" />
+      <div className="absolute -bottom-40 -left-40 w-96 h-96 bg-gold-50/30 rounded-full opacity-40" />
 
       <div className="container-custom relative z-10">
         {/* Header */}
@@ -251,24 +270,36 @@ export default function ProductsSection() {
             <span className="text-gradient-gold">Distribution</span>
           </h2>
           <p className="section-subtitle max-w-2xl mx-auto">
-            From pure sesame oil to premium imported dates — we supply only the finest
-            quality products to distributors, retailers, and manufacturers across India.
+            From pure Til Oil to premium Boondi Dana — we supply only the finest quality products
+            to distributors, retailers, and manufacturers across India.
           </p>
+
+          {/* Brand logos row */}
+          <div className="flex flex-wrap items-center justify-center gap-3 mt-6">
+            {['Shahnai', 'Lazeez', 'Shri Balaji Bhog', 'Pooja Til Oil'].map((brand) => (
+              <span
+                key={brand}
+                className="bg-white border-2 border-primary-100 text-primary-700 font-bold text-sm px-4 py-2 rounded-full shadow-sm"
+              >
+                {brand}
+              </span>
+            ))}
+          </div>
         </div>
 
         {/* Products Grid */}
         <div
           ref={gridRef}
-          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8"
+          className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-4 gap-8"
         >
-          {products.map((product, index) => (
-            <ProductCard key={product.id} product={product} index={index} />
+          {products.map((product) => (
+            <ProductCard key={product.id} product={product} />
           ))}
         </div>
 
         {/* Bottom CTA */}
         <div className="text-center mt-16">
-          <div className="bg-gradient-to-r from-primary-600 to-primary-500 rounded-3xl p-8 md:p-12 text-white relative overflow-hidden">
+          <div className="bg-gradient-to-r from-primary-700 to-primary-600 rounded-3xl p-8 md:p-12 text-white relative overflow-hidden">
             <div className="absolute inset-0 opacity-10">
               <div
                 className="absolute inset-0"
@@ -278,6 +309,8 @@ export default function ProductsSection() {
                 }}
               />
             </div>
+            {/* Gold top border */}
+            <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-gold via-accent to-gold" />
             <div className="relative z-10">
               <FiStar className="w-10 h-10 text-gold mx-auto mb-4" />
               <h3 className="text-2xl md:text-3xl font-bold mb-3">
@@ -289,15 +322,15 @@ export default function ProductsSection() {
               </p>
               <div className="flex flex-col sm:flex-row gap-4 justify-center">
                 <a
-                  href="https://wa.me/918081585715?text=Hello%20Shahnai%20Pvt%20Ltd%2C%20I%20would%20like%20to%20know%20more%20about%20your%20wholesale%20products."
+                  href="https://wa.me/919670998891?text=Hello%20Shahnai%20Food%20Products%2C%20I%20would%20like%20to%20know%20more%20about%20your%20wholesale%20products."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-gold"
                 >
                   WhatsApp Us Now
                 </a>
-                <a href="tel:+918081585715" className="btn-outline">
-                  Call: +91 80815 85715
+                <a href="tel:+919670998891" className="btn-outline">
+                  Call: +91 96709 98891
                 </a>
               </div>
             </div>

@@ -3,9 +3,9 @@
 @tailwind utilities;
 
 :root {
-  --primary: #0D5C3A;
-  --primary-light: #1a8c5c;
-  --primary-dark: #073823;
+  --primary: #CC1800;
+  --primary-light: #E03A1A;
+  --primary-dark: #7a0000;
   --gold: #D4A017;
   --gold-light: #F5D880;
   --accent: #FF8C00;
@@ -60,14 +60,14 @@ body {
   }
 
   .text-gradient-green {
-    background: linear-gradient(135deg, #0D5C3A, #1a8c5c, #0D5C3A);
+    background: linear-gradient(135deg, #CC1800, #E03A1A, #CC1800);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
   }
 
   .bg-hero {
-    background: linear-gradient(135deg, #0a3d26 0%, #0D5C3A 40%, #1a8c5c 70%, #0a3d26 100%);
+    background: linear-gradient(135deg, #7a0000 0%, #9a0800 25%, #CC1800 55%, #E03A1A 75%, #7a0000 100%);
   }
 
   .glass-card {
@@ -247,8 +247,8 @@ body {
 
 /* Gradient backgrounds */
 .bg-texture {
-  background-image: 
-    radial-gradient(circle at 20% 50%, rgba(13, 92, 58, 0.05) 0%, transparent 50%),
+  background-image:
+    radial-gradient(circle at 20% 50%, rgba(204, 24, 0, 0.05) 0%, transparent 50%),
     radial-gradient(circle at 80% 50%, rgba(212, 160, 23, 0.05) 0%, transparent 50%);
 }
 
@@ -272,7 +272,7 @@ body {
 
 .product-card:hover {
   transform: translateY(-8px);
-  box-shadow: 0 20px 60px rgba(13, 92, 58, 0.2);
+  box-shadow: 0 20px 60px rgba(204, 24, 0, 0.18);
 }
 
 .product-card::before {
@@ -282,7 +282,7 @@ body {
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #0D5C3A, #D4A017, #FF8C00);
+  background: linear-gradient(90deg, #CC1800, #D4A017, #FF8C00);
   transform: scaleX(0);
   transition: transform 0.4s ease;
 }
@@ -303,7 +303,7 @@ body {
   top: 0;
   bottom: 0;
   width: 2px;
-  background: linear-gradient(180deg, #0D5C3A, #D4A017);
+  background: linear-gradient(180deg, #CC1800, #D4A017);
   transform: translateX(-50%);
 }
 
@@ -355,7 +355,7 @@ body {
 }
 
 .form-input:focus {
-  box-shadow: 0 0 0 4px rgba(13, 92, 58, 0.1);
+  box-shadow: 0 0 0 4px rgba(204, 24, 0, 0.1);
 }
 
 /* Testimonial card */
@@ -388,11 +388,16 @@ body {
   align-items: center;
   justify-content: center;
   margin-bottom: 20px;
-  background: linear-gradient(135deg, rgba(13, 92, 58, 0.1), rgba(13, 92, 58, 0.2));
+  background: linear-gradient(135deg, rgba(204, 24, 0, 0.1), rgba(204, 24, 0, 0.2));
   transition: all 0.3s ease;
 }
 
 .feature-icon:hover {
-  background: linear-gradient(135deg, #0D5C3A, #1a8c5c);
+  background: linear-gradient(135deg, #CC1800, #E03A1A);
   transform: scale(1.1) rotate(5deg);
+}
+
+/* Hindi text support */
+.hindi-text {
+  font-family: 'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif;
 }

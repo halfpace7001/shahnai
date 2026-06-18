@@ -9,17 +9,17 @@ module.exports = {
     extend: {
       colors: {
         primary: {
-          DEFAULT: '#0D5C3A',
-          50: '#E8F5EE',
-          100: '#C5E5D3',
-          200: '#9FD2B8',
-          300: '#78BF9C',
-          400: '#51AC81',
-          500: '#2B9966',
-          600: '#0D5C3A',
-          700: '#0A4A2E',
-          800: '#073823',
-          900: '#042517',
+          DEFAULT: '#CC1800',
+          50: '#FFF0ED',
+          100: '#FFD4CB',
+          200: '#FFB3A3',
+          300: '#FF8C75',
+          400: '#F56040',
+          500: '#E03A1A',
+          600: '#CC1800',
+          700: '#A81300',
+          800: '#840F00',
+          900: '#600B00',
         },
         gold: {
           DEFAULT: '#D4A017',
@@ -51,7 +51,7 @@ module.exports = {
         inter: ['Inter', 'sans-serif'],
       },
       backgroundImage: {
-        'hero-gradient': 'linear-gradient(135deg, #0D5C3A 0%, #1a8c5c 50%, #0D5C3A 100%)',
+        'hero-gradient': 'linear-gradient(135deg, #7a0000 0%, #CC1800 50%, #7a0000 100%)',
         'gold-gradient': 'linear-gradient(135deg, #D4A017 0%, #F5D880 50%, #D4A017 100%)',
       },
       animation: {

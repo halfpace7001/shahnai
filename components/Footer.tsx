@@ -1,7 +1,7 @@
 'use client';
 
-import Link from 'next/link';
-import { FiPhone, FiMail, FiMapPin, FiInstagram, FiFacebook } from 'react-icons/fi';
+import Image from 'next/image';
+import { FiPhone, FiMail, FiMapPin, FiFacebook, FiYoutube } from 'react-icons/fi';
 
 const quickLinks = [
   { label: 'Home', href: '#hero' },
@@ -13,11 +13,10 @@ const quickLinks = [
 ];
 
 const productLinks = [
-  { label: 'Til Oil (Sesame Oil)', href: '#products' },
-  { label: 'Laddu Dana', href: '#products' },
-  { label: 'Namkeen Range', href: '#products' },
-  { label: 'Besan (Gram Flour)', href: '#products' },
-  { label: 'Premium Imported Dates', href: '#products' },
+  { label: 'Boondi Dana (Shahnai Gold / Lazeez)', href: '#products' },
+  { label: 'Chana Besan (Shri Balaji Bhog / Lazeez)', href: '#products' },
+  { label: 'Chana Sattu (Lazeez)', href: '#products' },
+  { label: 'Pooja Til Oil', href: '#products' },
 ];
 
 export default function Footer() {
@@ -30,38 +29,67 @@ export default function Footer() {
 
   return (
     <footer className="bg-gray-950 text-white">
+      {/* Top accent border */}
+      <div className="h-1 bg-gradient-to-r from-primary-600 via-gold to-primary-600" />
+
       {/* Main footer */}
       <div className="container-custom py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
           {/* Brand column */}
           <div className="lg:col-span-1">
+            {/* Logo */}
             <div className="flex items-center gap-3 mb-5">
-              <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-primary-600 to-primary-400 flex items-center justify-center shadow-lg">
-                <span className="text-white font-bold text-xl font-poppins">S</span>
-              </div>
-              <div>
-                <div className="font-bold text-xl text-white">Shahnai</div>
-                <div className="text-xs text-gold tracking-widest uppercase">Pvt Ltd</div>
+              <div className="relative w-40 h-20">
+                <Image
+                  src="/logo.svg"
+                  alt="Shahnai Food Products"
+                  fill
+                  className="object-contain object-left"
+                />
               </div>
             </div>
-            <p className="text-gray-400 font-inter text-sm leading-relaxed mb-6">
-              A trusted food manufacturing and wholesale distribution company from Gorakhpur,
-              Uttar Pradesh. Supplying premium quality food products across India since 2009.
+            <p className="text-gray-400 font-inter text-sm leading-relaxed mb-2">
+              <strong className="text-white">Shahnai Food Products</strong> &{' '}
+              <strong className="text-white">Shanker Pyari Industries</strong>
             </p>
+            <p className="text-gray-500 font-inter text-sm leading-relaxed mb-4">
+              Trusted food manufacturing and wholesale distribution from Gorakhpur, U.P.
+              Supplying premium quality food products across India since 2003.
+            </p>
+
+            {/* Tagline */}
+            <p
+              className="text-gold-400 text-sm font-semibold mb-5 italic"
+              style={{ color: '#D4A017', fontFamily: "'Noto Sans Devanagari', 'Arial Unicode MS', sans-serif" }}
+            >
+              नाम विश्वास का
+            </p>
+
+            {/* CEO / MD */}
+            <div className="flex gap-3 mb-5 text-xs">
+              <div className="bg-gray-900 rounded-lg px-3 py-2 border border-gray-800">
+                <div className="text-gray-500 uppercase tracking-wider text-xs">CEO</div>
+                <div className="text-white font-semibold">Manoj Agrahari</div>
+              </div>
+              <div className="bg-gray-900 rounded-lg px-3 py-2 border border-gray-800">
+                <div className="text-gray-500 uppercase tracking-wider text-xs">M.D.</div>
+                <div className="text-white font-semibold">Deepak Agrahari</div>
+              </div>
+            </div>
 
             {/* Social */}
             <div className="flex gap-3">
               <a
-                href="https://www.instagram.com/shahnai_brand"
+                href="https://www.youtube.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-10 h-10 rounded-xl bg-gradient-to-br from-pink-500 to-purple-600 flex items-center justify-center hover:shadow-lg hover:shadow-pink-500/30 transition-all duration-300 hover:-translate-y-1"
-                aria-label="Instagram"
+                className="w-10 h-10 rounded-xl bg-red-600 flex items-center justify-center hover:shadow-lg hover:shadow-red-500/30 transition-all duration-300 hover:-translate-y-1"
+                aria-label="YouTube"
               >
-                <FiInstagram className="w-5 h-5" />
+                <FiYoutube className="w-5 h-5" />
               </a>
               <a
-                href="https://www.facebook.com/shahnai"
+                href="https://www.facebook.com"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center hover:shadow-lg hover:shadow-blue-500/30 transition-all duration-300 hover:-translate-y-1"
@@ -70,7 +98,7 @@ export default function Footer() {
                 <FiFacebook className="w-5 h-5" />
               </a>
               <a
-                href="https://wa.me/918081585715?text=Hello%20Shahnai%20Pvt%20Ltd%2C%20I%20would%20like%20to%20know%20more%20about%20your%20wholesale%20products."
+                href="https://wa.me/919670998891?text=Hello%20Shahnai%20Food%20Products%2C%20I%20would%20like%20to%20know%20more%20about%20your%20wholesale%20products."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="w-10 h-10 rounded-xl bg-green-600 flex items-center justify-center hover:shadow-lg hover:shadow-green-500/30 transition-all duration-300 hover:-translate-y-1"
@@ -109,14 +137,29 @@ export default function Footer() {
                 <li key={link.label}>
                   <button
                     onClick={() => handleNavClick(link.href)}
-                    className="text-gray-400 hover:text-white text-sm font-inter transition-colors duration-200 hover:translate-x-1 inline-flex items-center gap-1 group"
+                    className="text-gray-400 hover:text-white text-sm font-inter transition-colors duration-200 hover:translate-x-1 inline-flex items-center gap-1 group text-left"
                   >
-                    <span className="text-gold opacity-0 group-hover:opacity-100 transition-opacity" style={{color: '#D4A017'}}>›</span>
+                    <span className="text-gold opacity-0 group-hover:opacity-100 transition-opacity flex-shrink-0" style={{color: '#D4A017'}}>›</span>
                     {link.label}
                   </button>
                 </li>
               ))}
             </ul>
+
+            {/* Brands */}
+            <div className="mt-6">
+              <h5 className="text-gray-500 text-xs font-semibold uppercase tracking-widest mb-3">Our Brands</h5>
+              <div className="flex flex-wrap gap-2">
+                {['Shahnai', 'Lazeez', 'Shri Balaji Bhog', 'Pooja Til Oil'].map((brand) => (
+                  <span
+                    key={brand}
+                    className="bg-gray-900 border border-gray-700 text-gray-300 text-xs px-3 py-1.5 rounded-full"
+                  >
+                    {brand}
+                  </span>
+                ))}
+              </div>
+            </div>
           </div>
 
           {/* Contact */}
@@ -126,27 +169,34 @@ export default function Footer() {
               <li className="flex items-start gap-3">
                 <FiMapPin className="w-5 h-5 text-primary-400 mt-0.5 flex-shrink-0" />
                 <p className="text-gray-400 text-sm font-inter leading-relaxed">
-                  Mirzapur, Godiyana,<br />
-                  Gorakhpur, Uttar Pradesh<br />
-                  – 273005, India
+                  Mirzapur, Gorakhpur,<br />
+                  Uttar Pradesh – 273005, India
                 </p>
               </li>
               <li className="flex items-center gap-3">
                 <FiPhone className="w-5 h-5 text-primary-400 flex-shrink-0" />
-                <a
-                  href="tel:+918081585715"
-                  className="text-gray-400 hover:text-white text-sm font-inter transition-colors"
-                >
-                  +91 80815 85715
-                </a>
+                <div>
+                  <a
+                    href="tel:+919670998891"
+                    className="text-gray-400 hover:text-white text-sm font-inter transition-colors block"
+                  >
+                    +91 96709 98891
+                  </a>
+                  <a
+                    href="tel:+919415139101"
+                    className="text-gray-400 hover:text-white text-sm font-inter transition-colors block"
+                  >
+                    +91 94151 39101
+                  </a>
+                </div>
               </li>
               <li className="flex items-center gap-3">
                 <FiMail className="w-5 h-5 text-primary-400 flex-shrink-0" />
                 <a
-                  href="mailto:shahnai_brand@gmail.com"
-                  className="text-gray-400 hover:text-white text-sm font-inter transition-colors"
+                  href="mailto:industriesshankerpyari2020@gmail.com"
+                  className="text-gray-400 hover:text-white text-xs font-inter transition-colors break-all"
                 >
-                  shahnai_brand@gmail.com
+                  industriesshankerpyari2020@gmail.com
                 </a>
               </li>
             </ul>
@@ -161,7 +211,7 @@ export default function Footer() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Shahnai Location"
+                title="Shahnai Food Products Location"
               />
             </div>
           </div>
@@ -172,10 +222,10 @@ export default function Footer() {
       <div className="border-t border-gray-800">
         <div className="container-custom py-5 flex flex-col sm:flex-row items-center justify-between gap-3">
           <p className="text-gray-500 text-sm font-inter">
-            © 2026 Shahnai Pvt Ltd. All Rights Reserved.
+            © 2026 Shahnai Food Products & Shanker Pyari Industries. All Rights Reserved.
           </p>
           <p className="text-gray-600 text-xs font-inter">
-            Designed with ❤️ for premium food excellence
+            Since 2003 · Mirzapur, Gorakhpur, U.P.
           </p>
         </div>
       </div>
